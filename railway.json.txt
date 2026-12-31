@@ -1,0 +1,7 @@
+ railway.json 
+{
+  "deploy": {
+
+    "startCommand": "gunicorn app:app"
+  }
+}
