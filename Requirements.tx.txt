@@ -1,0 +1,6 @@
+Requirements.txt
+  
+Flask
+pytesseract
+Pillow
+googletrans
