@@ -1,4 +1,4 @@
-App.py
+app.py
 import os
 from flask import Flask, request, jsonify, abort
 from PIL import Image
